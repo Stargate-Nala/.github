@@ -36,6 +36,9 @@ XH — isiXhosa
 ST — Sesotho  
 TN — Setswana  
 TS — Xitsonga  
+SS — Siswati  
+VE — Tshivenda  
+NS — Sepedi (Northern Sotho)  
 NR — isiNdebele
 
 ### Chat or speak naturally
@@ -49,8 +52,6 @@ NR — isiNdebele
 **You:** Yebo, ngicela uhlole isimo sezulu eThekwini namuhla.  
 **Nala:** Isimo sezulu eThekwini namuhla: ⛅ 24°C, Kancane imvula, Umoya: 18 km/h  
 **You:** Ngiyabonga!
-
-Nala logo
 
 # Our Story
 
