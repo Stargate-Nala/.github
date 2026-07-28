@@ -47,7 +47,6 @@ NR — isiNdebele
 **Nala:** Johannesburg is sunny at 22°C today ☀️ Expect clear skies this afternoon.
 
 ### Chat via WhatsApp
-**Nala:** Sawubona mngani!  
 **Nala:** Sawubona! Ngingakusiza ngani namhlanje? Ngingabheka isimo sezulu noma ngifune izithombe.  
 **You:** Yebo, ngicela uhlole isimo sezulu eThekwini namuhla.  
 **Nala:** Isimo sezulu eThekwini namuhla: ⛅ 24°C, Kancane imvula, Umoya: 18 km/h  
